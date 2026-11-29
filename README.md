@@ -65,11 +65,14 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔨 Pushed to `main` in [LOGANLEEE/danyeowa](https://github.com/LOGANLEEE/danyeowa)
-- 🔨 Pushed to `fix/the-board-disappears-in-dark-mode` in [LOGANLEEE/danyeowa](https://github.com/LOGANLEEE/danyeowa)
-- 🔨 Pushed to `fix/day-card-says-where-she-sleeps` in [LOGANLEEE/danyeowa](https://github.com/LOGANLEEE/danyeowa)
-- 🔨 Pushed to `fix/audit-targets-contrast-focus` in [LOGANLEEE/danyeowa](https://github.com/LOGANLEEE/danyeowa)
-- 🔨 Pushed to `main` in [LOGANLEEE/LOGANLEEE](https://github.com/LOGANLEEE/LOGANLEEE)
+- 🔨 Pushed to `main` in [LOGANLEEE/react_template](https://github.com/LOGANLEEE/react_template)
+- 🔨 Pushed to `master` in [LOGANLEEE/influence_mall](https://github.com/LOGANLEEE/influence_mall)
+- 🔨 Pushed to `main` in [LOGANLEEE/chj_todo_func](https://github.com/LOGANLEEE/chj_todo_func)
+- 🔨 Pushed to `master` in [LOGANLEEE/front-nia](https://github.com/LOGANLEEE/front-nia)
+- 🔨 Pushed to `main` in [LOGANLEEE/chj_todo_class](https://github.com/LOGANLEEE/chj_todo_class)
+- 🔨 Pushed to `master` in [LOGANLEEE/toy2](https://github.com/LOGANLEEE/toy2)
+- 🔨 Pushed to `main` in [LOGANLEEE/resume](https://github.com/LOGANLEEE/resume)
+- 🔨 Pushed to `fix/node-forge-1.4.4` in [LOGANLEEE/toy2](https://github.com/LOGANLEEE/toy2)
 <!--END_SECTION:activity-->
 
 <div align="center">
