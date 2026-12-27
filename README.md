@@ -65,7 +65,6 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔨 Pushed to `main` in [LOGANLEEE/react_template](https://github.com/LOGANLEEE/react_template)
 - 🔨 Pushed to `master` in [LOGANLEEE/influence_mall](https://github.com/LOGANLEEE/influence_mall)
 - 🔨 Pushed to `main` in [LOGANLEEE/chj_todo_func](https://github.com/LOGANLEEE/chj_todo_func)
 - 🔨 Pushed to `master` in [LOGANLEEE/front-nia](https://github.com/LOGANLEEE/front-nia)
