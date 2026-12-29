@@ -65,8 +65,7 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-- 🔨 Pushed to `master` in [LOGANLEEE/influence_mall](https://github.com/LOGANLEEE/influence_mall)
-- 🔨 Pushed to `main` in [LOGANLEEE/chj_todo_func](https://github.com/LOGANLEEE/chj_todo_func)
+
 <!--END_SECTION:activity-->
 
 <div align="center">
