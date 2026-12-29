@@ -71,7 +71,6 @@
 - 🔨 Pushed to `main` in [LOGANLEEE/chj_todo_class](https://github.com/LOGANLEEE/chj_todo_class)
 - 🔨 Pushed to `master` in [LOGANLEEE/toy2](https://github.com/LOGANLEEE/toy2)
 - 🔨 Pushed to `main` in [LOGANLEEE/resume](https://github.com/LOGANLEEE/resume)
-- 🔨 Pushed to `fix/node-forge-1.4.4` in [LOGANLEEE/toy2](https://github.com/LOGANLEEE/toy2)
 <!--END_SECTION:activity-->
 
 <div align="center">
